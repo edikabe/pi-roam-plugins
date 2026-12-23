@@ -9,7 +9,7 @@
   --muted: #585954;
   --paper: #f8f7f2;
   --line: #d5d4cb;
-  --orange: #e36b3f;
+  --orange: #fb5928;
   font:
     16px Space,
     Arial,
@@ -170,18 +170,18 @@ article {
   box-shadow: 0 3px 0 #25221308;
 }
 .vite {
-  --tint: #efc5a5;
+  --tint: #ffb57d;
 }
 .bambu {
-  --tint: #badaca;
+  --tint: #9de0c8;
 }
 .lm {
-  --tint: #d0cae9;
+  --tint: #c6bbfa;
 }
 .cover {
   position: relative;
   background:
-    radial-gradient(#00000017 0.76px, transparent 1px) center / 10px 10px,
+    radial-gradient(#0002 0.76px, transparent 1px) center / 10px 10px,
     var(--tint);
   border-bottom: 1px solid #0002;
   overflow: hidden;
