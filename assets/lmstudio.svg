@@ -4,17 +4,17 @@
     <path id="edge" d="M79.5 101v13q0 3 5 6l86 43q9 4 19 0l86-43q5-3 5-6v-13Z"/>
     <path id="pin" d="M103 133 91 139v9l6 3v-8l13-7" fill="#fffbef" stroke-width="2.2"/>
     <g id="pins"><use href="#pin"/><use href="#pin" x="12" y="6"/><use href="#pin" x="24" y="12"/><use href="#pin" x="36" y="18"/><use href="#pin" x="48" y="24"/><use href="#pin" x="60" y="30"/></g>
-    <g id="board"><use href="#edge" fill="#7562c9"/><use href="#top" fill="#b09afa"/><path d="M180 151v13"/></g>
+    <g id="board"><use href="#edge" fill="#7e71b6"/><use href="#top" fill="#b2a3e3"/><path d="M180 151v13"/></g>
   </defs>
   <path d="M65 154 182 105l112 47-112 59Z" fill="#584293" opacity=".18" stroke="none"/>
   <use href="#board" y="22"/><use href="#pins"/><use href="#pins" transform="translate(360) scale(-1 1)"/>
   <use href="#edge" y="10" fill="#211e2c"/><use href="#board" y="2"/>
   <use href="#edge" y="-11" fill="#211e2c"/>
-  <use href="#edge" y="-24" fill="#e3d8ff"/><use href="#top" y="-24" fill="#fffcf1"/>
+  <use href="#edge" y="-24" fill="#e1daf4"/><use href="#top" y="-24" fill="#fffcf1"/>
   <path d="M180 127v13m-89-55v7m6-4v7m6-4v7m6-4v7" stroke-width="2"/>
   <path d="m100 76 80-39 80 39M111 83l69 34 69-34" stroke="#a699c4" stroke-width="1.8"/>
   <path d="M137 77h5m8-6v12m10-21v29m10-25v20m10-36v53m10-39v25m10-29v34m10-25v15m8-7h4" stroke-width="5.4"/>
-  <path d="M180 51v51m20-41v32m-40-30v27" stroke="#7653da" stroke-width="5.4"/>
+  <path d="M180 51v51m20-41v32m-40-30v27" stroke="#8066c1" stroke-width="5.4"/>
   <path d="m76 81-14-5m18-4-6-11m202 16 13-9m-19 1 5-14M55 150l12-6m220-2 12 6" stroke-width="2.4"/>
   <path d="M111 29q0 13-10 14 10 1 10 13 1-13 11-13-10-1-11-14ZM301 94q0 10-8 11 8 0 8 11 1-11 9-11-8-1-9-11Z" fill="#fffcf1" stroke-width="2"/>
 </svg>
