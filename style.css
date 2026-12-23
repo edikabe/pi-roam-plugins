@@ -157,7 +157,7 @@ i {
 }
 section {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(14px, 1.8vw, 25px);
 }
 article {
@@ -174,6 +174,9 @@ article {
 }
 .bambu {
   --tint: #9de0c8;
+}
+.pangolin {
+  --tint: #a7d6ff;
 }
 .lm {
   --tint: #c6bbfa;
@@ -333,7 +336,10 @@ input {
     box-shadow: 0 2px 6px #0002;
   }
 }
-@media (max-width: 1030px) {
+@media (min-width: 881px) and (max-width: 1199px) {
+  section { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px), (max-width: 1030px) {
   body {
     width: 94%;
   }
@@ -486,4 +492,8 @@ input {
   .info {
     padding-block: 20px;
   }
+}
+@media (min-width: 1200px) {
+  .info { padding: 14px; }
+  .copy { padding: 0 9px; }
 }

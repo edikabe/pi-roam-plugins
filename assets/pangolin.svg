@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 224" fill="none" stroke="#172535" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="node">
+      <path d="M-36 0 0-18 36 0v18L0 36l-36-18Z" fill="#4c99dc"/>
+      <path d="m-36 0 36 18L36 0 0-18Z" fill="#fffbed"/>
+      <path d="M0 18v18M-28 12l12 6"/><circle cx="23" cy="15" r="3" fill="#bcffad"/>
+    </g>
+  </defs>
+  <path d="m41 153 140-70 140 70-140 65Z" stroke="none" fill="#214679" opacity=".17"/>
+  <path d="m84 131 96-48 96 48-96 48Z" stroke-width="6"/><path d="m84 131 96-48 96 48-96 48Z" stroke="#fffbed" stroke-width="2"/>
+  <use href="#node" x="81" y="118"/><use href="#node" x="279" y="118"/><use href="#node" x="180" y="166"/>
+  <path d="M141 76V58a39 39 0 0 1 78 0v18h-15V58a24 24 0 0 0-48 0v18Z" fill="#fffbed"/>
+  <rect x="129" y="68" width="106" height="80" rx="13" fill="#265eab"/>
+  <rect x="123" y="63" width="104" height="80" rx="13" fill="#ffe188"/>
+  <path d="M169 106a12 12 0 1 1 12 0l3 16h-18Z" fill="#172535"/>
+  <path d="M134 85v-6a6 6 0 0 1 6-6h9" stroke="#fffbed" stroke-width="5"/>
+</svg>

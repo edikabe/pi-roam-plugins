@@ -1,6 +1,6 @@
 # Pi Roam plugins by edikabe
 
-[Open the catalog](https://edikabe.github.io/pi-roam-plugins/) · [Vite Dev Server](https://github.com/edikabe/pi-roam-vite) · [Bambu Lab](https://github.com/edikabe/pi-roam-bambulab) · [LM Studio](https://github.com/edikabe/pi-roam-lmstudio)
+[Open the catalog](https://edikabe.github.io/pi-roam-plugins/) · [Vite Dev Server](https://github.com/edikabe/pi-roam-vite) · [Bambu Lab](https://github.com/edikabe/pi-roam-bambulab) · [LM Studio](https://github.com/edikabe/pi-roam-lmstudio) · [Pangolin](https://github.com/edikabe/pi-roam-pangolin)
 
 A small, independent English and French catalog. No build step, analytics, external font requests or GitHub API calls. Copying a source gives you a `git:github.com/…` reference to paste in Pi Roam → Plugins → Add plugin. Review the plugin code and requirements before installing.
 
